@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zubair Raofi | IT Support</title>
+<meta name="description" content="Zubair Raofi, IT support in the Seattle area. Projects, certifications in progress, skills and contact.">
+<meta name="theme-color" content="#0f141b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<!-- PAGE START -->
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#top">Zubair Raofi</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#projects">Projects</a>
+      <a href="#certs">Certs</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ABOUT -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">IT Support · Seattle area</p>
+      <h1>I keep people and their equipment working, and I build tools on the side.</h1>
+      <p class="lede">I'm Zubair. I work at Swiss Post Solutions supporting Amazon corporate offices across Seattle, where I troubleshoot printers, copiers and connectivity issues and help employees day to day. Before that I was an Assistant Manager at Giant Food, running shifts and training new staff. I'm finishing a BAS in Cybersecurity at Green River College and studying for CompTIA A+.</p>
+      <p class="lede">I'm looking for a Help Desk, IT Support or Desktop Support role in the Seattle area, on-site, hybrid or remote.</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="assets/resume/Zubair_Raofi_Resume.pdf" download>Download resume</a>
+        <a class="btn" href="#contact">Contact me</a>
+      </div>
+      <ul class="facts">
+        <li><span>Now</span>Business Service Center Associate, Swiss Post Solutions</li>
+        <li><span>School</span>BAS Cybersecurity, Green River College (2027)</li>
+        <li><span>Languages</span>English, Dari (fluent), Hindi (conversational)</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <p class="section-intro">Things I've built and use myself.</p>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Personal Finance App</h3>
+          <a class="live" href="https://finance-app-fawn-eta.vercel.app/" target="_blank" rel="noopener">Live site ↗</a>
+        </div>
+        <p class="project-sum">A private web app I use to track my spending, budgets, investments and bills. It works on my phone and my laptop.</p>
+        <dl class="project-grid">
+          <div><dt>Problem</dt><dd>My spending was spread across several bank and card accounts, and I wanted one place to see where my money goes, stay on budget and not miss a bill.</dd></div>
+          <div><dt>What it does</dt><dd>CSV import from my bank, categories with monthly budgets and an 80% warning, an investing tracker with live prices, a debt payoff plan, bill and payday reminders by email and push notification, and a dashboard with charts.</dd></div>
+          <div><dt>Tech</dt><dd><ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Supabase (Postgres + Auth)</li><li>Row-level security</li><li>Vercel</li><li>Recharts</li><li>Vitest + GitHub Actions</li></ul></dd></div>
+          <div><dt>What I learned</dt><dd>How login and row-level security keep each user's data private, how messy real bank CSVs are to parse, and how to run scheduled jobs and push notifications on a free hosting plan.</dd></div>
+        </dl>
+        <div class="shots">
+          <figure class="shot"><img src="assets/screenshots/finance-dashboard.png" alt="Finance app dashboard with demo data"><figcaption>Dashboard (demo data)</figcaption></figure>
+          <figure class="shot"><img src="assets/screenshots/finance-spending.png" alt="Finance app spending page with demo data"><figcaption>Spending and budgets (demo data)</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>Jarvis</h3>
+          <span class="live muted">Runs locally</span>
+        </div>
+        <p class="project-sum">My own voice assistant that runs on my Mac, with a Python server and an HTML dashboard.</p>
+        <dl class="project-grid">
+          <div><dt>Problem</dt><dd>I wanted an assistant I control myself, running on my own machine, that I can keep adding new abilities to.</dd></div>
+          <div><dt>What it does</dt><dd>Wakes on "Hey Jarvis" or a typed command. It watches my Mac's CPU, memory, disk and battery and flags problems, tracks my goals, follows stocks and headlines, and keeps a trading journal. It can see and control the screen only after I grant macOS permission.</dd></div>
+          <div><dt>Tech</dt><dd><ul class="tags"><li>Python</li><li>HTML / CSS / JavaScript</li><li>Claude API</li><li>macOS</li><li>Self-hosted</li></ul></dd></div>
+          <div><dt>What I learned</dt><dd>How to run and troubleshoot a local server, how the pieces of a voice pipeline fit together, and how to add features to something without breaking what already works.</dd></div>
+        </dl>
+        <div class="shots">
+          <figure class="shot shot-wide"><img src="assets/screenshots/jarvis-dashboard.png" alt="Jarvis dashboard showing system health, voice settings, goals, markets and the assistant log"><figcaption>Dashboard</figcaption></figure>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-head">
+          <h3>A+ Study Lab</h3>
+          <span class="live muted">Personal tool</span>
+        </div>
+        <p class="project-sum">A study tool I built for the CompTIA A+ exams (220-1201 and 220-1202) that shows me where my weak spots are and what to study next.</p>
+        <dl class="project-grid">
+          <div><dt>Problem</dt><dd>The A+ objectives list is long, and some domains count for a lot more of the exam than others. I wanted my study time to go to the topics that would cost me the most points.</dd></div>
+          <div><dt>What it does</dt><dd>I rate every exam objective from 0 (no idea) to 3 (could teach it). A heatmap sized by exam weight shows my readiness per domain, and a "Study next" list ranks domains by the points I'm leaving on the table. It also has flashcards, matching drills, terminal practice and practice tickets, plus export and import of my progress.</dd></div>
+          <div><dt>What I learned</dt><dd>Weighting by exam domain changes what I should study first, and rating each objective shows gaps that a single practice test score hides.</dd></div>
+        </dl>
+        <div class="shots">
+          <figure class="shot shot-wide"><img src="assets/screenshots/aplus-study-lab.png" alt="A+ Study Lab heatmap of Core 1 domains and a Study next list ranked by exam points"><figcaption>Core 1 heatmap and Study next list</figcaption></figure>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- CERTIFICATIONS -->
+  <section id="certs" class="section">
+    <div class="wrap">
+      <h2>Certifications</h2>
+      <p class="section-intro">All in progress. I'll update this as I pass each one.</p>
+      <ul class="certs">
+        <li class="cert">
+          <div><h3>CompTIA A+ Core 1</h3><p class="code">220-1201</p></div>
+          <div class="cert-status"><span class="pill">Studying</span><span class="target">Exam target: Dec 2026</span></div>
+        </li>
+        <li class="cert">
+          <div><h3>CompTIA A+ Core 2</h3><p class="code">220-1202</p></div>
+          <div class="cert-status"><span class="pill pill-quiet">Next</span><span class="target">After Core 1</span></div>
+        </li>
+        <li class="cert">
+          <div><h3>CompTIA Cloud+</h3><p class="code">IT 244 prep course, Fall 2026</p></div>
+          <div class="cert-status"><span class="pill">In class</span><span class="target">Exam target: TBD</span></div>
+        </li>
+        <li class="cert">
+          <div><h3>CompTIA Project+</h3><p class="code">Self-study</p></div>
+          <div class="cert-status"><span class="pill">Studying</span><span class="target">Exam target: TBD</span></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div class="skill">
+          <h3>Troubleshooting &amp; hardware</h3>
+          <p>Printer and copier troubleshooting, connectivity issues, office equipment maintenance, PC hardware (A+ study)</p>
+        </div>
+        <div class="skill">
+          <h3>Operating systems</h3>
+          <p>Windows support and administration, Linux (Ubuntu install and setup), working familiarity with macOS</p>
+        </div>
+        <div class="skill">
+          <h3>Networking basics</h3>
+          <p>Cisco Packet Tracer, extended ACLs and wildcard masks, DNS, HTTP/S, NTP and ICMP monitoring</p>
+        </div>
+        <div class="skill">
+          <h3>Cloud &amp; security basics</h3>
+          <p>Cloud concepts (Cloud+ coursework), endpoint security fundamentals, incident handling, risk management</p>
+        </div>
+        <div class="skill">
+          <h3>Scripting</h3>
+          <p>Windows PowerShell: cmdlets, variables, troubleshooting scripts</p>
+        </div>
+        <div class="skill">
+          <h3>Customer service</h3>
+          <p>High-volume support for employees across many Amazon offices, calm under pressure, training and supervising staff</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p class="section-intro">Send me a message here and it comes straight to my inbox. I'll reply by email.</p>
+
+      <form class="contact-form" id="contact-form" action="/api/contact" method="post" novalidate>
+        <div class="field">
+          <label for="cf-name">Name</label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+        </div>
+        <div class="field">
+          <label for="cf-email">Your email</label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required>
+        </div>
+        <div class="field field-full">
+          <label for="cf-message">Message</label>
+          <textarea id="cf-message" name="message" rows="5" maxlength="5000" required></textarea>
+        </div>
+        <!-- Spam trap: people never see or fill this field -->
+        <div class="trap" aria-hidden="true">
+          <label for="cf-website">Website</label>
+          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-foot field-full">
+          <button class="btn btn-primary" type="submit" id="cf-submit">Send message</button>
+          <p class="form-status" id="cf-status" role="status" aria-live="polite"></p>
+        </div>
+      </form>
+
+      <ul class="contact">
+        <!-- LinkedIn: add your profile URL here, then remove the comment markers
+        <li>
+          <span class="label">LinkedIn</span>
+          <a class="value" href="https://www.linkedin.com/in/YOUR-PROFILE" target="_blank" rel="noopener">LinkedIn profile</a>
+        </li>
+        -->
+        <li>
+          <span class="label">GitHub</span>
+          <a class="value" href="https://github.com/Zubairraofi26" target="_blank" rel="noopener">github.com/Zubairraofi26</a>
+        </li>
+      </ul>
+      <a class="btn" href="assets/resume/Zubair_Raofi_Resume.pdf" download>Download resume</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">Zubair Raofi · Seattle area</div>
+</footer>
+<!-- PAGE END -->
+<script src="js/main.js"></script>
+</body>
+</html>
